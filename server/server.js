@@ -16,7 +16,7 @@ const app = express();
 // Middleware
 app.use(cors(
     {
-    origin: ["https://event-organiser-beige.vercel.app",
+    origin: ["https://event-organiser-backend-three.vercel.app",
         "http://localhost:5173"
     ],  
     credentials: true
